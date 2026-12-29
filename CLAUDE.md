@@ -19,6 +19,14 @@ apps consistent across changes. The design features worth keeping were
 written down first (in design notes on his machine, summarised in the README) and the source was not exported. This is not a
 port of any of them.
 
+## Status: frozen, bug fixes only
+
+Frozen since 29 December 2026 (Dermot, verbatim: *"freeze the Range and keep the tutorial open for field lessons"*). Only a bug fix lands
+here: something broken on the page, in the checks or in the publishing. No
+new range, animal, behaviour or feature, no polish, and no next-improvement
+read. The page stays published and playable, and the repository is not
+archived, so a fix needs no unlocking. It reopens when Dermot says so.
+
 ## The prime directive
 
 **Everything the player can meet lives in the WORLD DATA section at the
