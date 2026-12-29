@@ -19,13 +19,14 @@ apps consistent across changes. The design features worth keeping were
 written down first (in design notes on his machine, summarised in the README) and the source was not exported. This is not a
 port of any of them.
 
-## Status: frozen, bug fixes only
+## Status: frozen, except real defects and new plates from the field
 
-Frozen since 29 December 2026 (Dermot, verbatim: *"freeze the Range and keep the tutorial open for field lessons"*). Only a bug fix lands
-here: something broken on the page, in the checks or in the publishing. No
-new range, animal, behaviour or feature, no polish, and no next-improvement
-read. The page stays published and playable, and the repository is not
-archived, so a fix needs no unlocking. It reopens when Dermot says so.
+Frozen on 30 November 2026, and confirmed on 29 December 2026 (Dermot,
+verbatim: *"keep the November terms"*). Two things still land: a fix for a
+real defect, and a new plate from a real outing with no engine change
+(Zambia 2027 is the obvious one). No new feature, no polish, and no
+next-improvement read. The page stays published and linked, and the
+repository is not archived. It reopens further only when Dermot says so.
 
 ## The prime directive
 
